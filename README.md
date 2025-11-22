@@ -13,6 +13,10 @@ It demonstrates the core components of a real search engine:
 
 It is not designed for production use. The goal is to understand how full-text indexing works under the hood, without relying on external libraries or databases.
 
+<p align="center">
+  <img src="examples/demo.gif" alt="Demo" />
+</p>
+
 ## Features
 
 - Index plain .txt documents
